@@ -24,16 +24,6 @@ x install n8n-mcp
 | Sh | 1,645 | 322 | 337 | 22 |
 | Tsx | 725 | 3 | 30 | 21 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **7.8 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-- **Vulnerabilities** (0/10) — 107 existing vulnerabilities detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/czlonkowski/n8n-mcp>
@@ -48,22 +38,22 @@ x install n8n-mcp
 
 ## 流行度
 
-- **Star**: 23,331 · **Fork**: 3,678 · **开放 issue**: 451 · **贡献者**: 37
+- **Star**: 23,332 · **Fork**: 3,677 · **开放 issue**: 451 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 322 · **已合并 PR**: 440 · **开放 PR**: 35 · **已关闭 issue**: 432 · **开放 issue**: 19 · **提交数**: 1384
+- **发布数**: 322 · **已合并 PR**: 440 · **开放 PR**: 40 · **已关闭 issue**: 432 · **开放 issue**: 19 · **提交数**: 1384
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 13 | 16 | 6 | 1 | 1 | 25 |
-| last60d | 2026-10-01 | 31 | 29 | 13 | 9 | 1 | 70 |
-| 90d | 2026-09-01 | 51 | 60 | 20 | 35 | 2 | 135 |
-| last180d | 2026-06-03 | 100 | 150 | 29 | 71 | 11 | 280 |
-| 360d | 2025-12-05 | 100 | 275 | 34 | 218 | 14 | 433 |
-| last720d | 2024-12-10 | 100 | 440 | 35 | 432 | 19 | 1384 |
+| 30d | 2026-11-01 | 13 | 16 | 11 | 1 | 1 | 25 |
+| last60d | 2026-10-02 | 30 | 29 | 18 | 7 | 1 | 70 |
+| 90d | 2026-09-02 | 51 | 53 | 23 | 32 | 2 | 135 |
+| last180d | 2026-06-04 | 100 | 150 | 34 | 70 | 10 | 280 |
+| 360d | 2025-12-06 | 100 | 275 | 39 | 218 | 14 | 433 |
+| last720d | 2024-12-11 | 100 | 440 | 40 | 432 | 19 | 1384 |
 
 ## Release 资产
 
@@ -81,4 +71,4 @@ n8n-mcp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:22:12Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:22:35Z._

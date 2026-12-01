@@ -24,16 +24,6 @@ Total: **264,039** lines of code across **758** files in the top 5 languages.
 | Sh | 1,645 | 322 | 337 | 22 |
 | Tsx | 725 | 3 | 30 | 21 |
 
-## OpenSSF Scorecard
-
-Overall score: **7.8 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-- **Vulnerabilities** (0/10) — 107 existing vulnerabilities detected
-
 ## Source
 
 - **Upstream**: <https://github.com/czlonkowski/n8n-mcp>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,331 · **Forks**: 3,678 · **Open issues**: 451 · **Contributors**: 37
+- **Stars**: 23,332 · **Forks**: 3,677 · **Open issues**: 451 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 322 · **Merged PRs**: 440 · **Open PRs**: 35 · **Closed issues**: 432 · **Open issues**: 19 · **Commits**: 1384
+- **Releases**: 322 · **Merged PRs**: 440 · **Open PRs**: 40 · **Closed issues**: 432 · **Open issues**: 19 · **Commits**: 1384
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 13 | 16 | 6 | 1 | 1 | 25 |
-| last60d | 2026-10-01 | 31 | 29 | 13 | 9 | 1 | 70 |
-| 90d | 2026-09-01 | 51 | 60 | 20 | 35 | 2 | 135 |
-| last180d | 2026-06-03 | 100 | 150 | 29 | 71 | 11 | 280 |
-| 360d | 2025-12-05 | 100 | 275 | 34 | 218 | 14 | 433 |
-| last720d | 2024-12-10 | 100 | 440 | 35 | 432 | 19 | 1384 |
+| 30d | 2026-11-01 | 13 | 16 | 11 | 1 | 1 | 25 |
+| last60d | 2026-10-02 | 30 | 29 | 18 | 7 | 1 | 70 |
+| 90d | 2026-09-02 | 51 | 53 | 23 | 32 | 2 | 135 |
+| last180d | 2026-06-04 | 100 | 150 | 34 | 70 | 10 | 280 |
+| 360d | 2025-12-06 | 100 | 275 | 39 | 218 | 14 | 433 |
+| last720d | 2024-12-11 | 100 | 440 | 40 | 432 | 19 | 1384 |
 
 ## Release assets
 
@@ -81,4 +71,4 @@ Install metadata for n8n-mcp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:22:11Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:35Z._
