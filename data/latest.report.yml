@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.104.2"
   latestRelease: "v2.104.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:20:30Z
+  collectedAt: 2026-12-02T22:16:27Z
 timeline:
   created: 2025-06-07
   lastCommit: 2026-11-27
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-27
   lastPrerelease: 
 popularity:
-  star: 23332
+  star: 23336
   watcher: 155
   fork: 3677
   release: 322
   contributor: 37
   pullRequest: 722
-  issue: 451
+  issue: 435
 language:
   TypeScript: 9497353
   JavaScript: 221141
@@ -32,31 +32,31 @@ language:
 totalBytes: 9808538
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 13
-    mergedPR: 16
+    mergedPR: 15
     openPR: 11
     closedIssue: 1
-    openIssue: 1
+    openIssue: 2
     commit: 25
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 30
     mergedPR: 29
     openPR: 18
     closedIssue: 7
-    openIssue: 1
+    openIssue: 2
     commit: 70
   last90d:
-    since: 2026-09-02
-    release: 51
-    mergedPR: 53
+    since: 2026-09-03
+    release: 49
+    mergedPR: 49
     openPR: 23
-    closedIssue: 32
-    openIssue: 2
+    closedIssue: 30
+    openIssue: 3
     commit: 135
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 100
     mergedPR: 150
     openPR: 34
@@ -64,31 +64,31 @@ recent:
     openIssue: 10
     commit: 280
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 100
-    mergedPR: 275
+    mergedPR: 274
     openPR: 39
-    closedIssue: 218
-    openIssue: 14
+    closedIssue: 200
+    openIssue: 15
     commit: 433
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
     mergedPR: 440
     openPR: 40
-    closedIssue: 432
-    openIssue: 19
+    closedIssue: 415
+    openIssue: 20
     commit: 1384
 total:
   release: 322
   mergedPR: 440
   openPR: 40
-  closedIssue: 432
-  openIssue: 19
+  closedIssue: 415
+  openIssue: 20
   commit: 1384
 ---
 path: /home/runner/.x-repo/github.com/czlonkowski/n8n-mcp
-collectedAt: 2026-12-01T19:22:14Z
+collectedAt: 2026-12-02T22:18:05Z
 loc:
   TypeScript:
     code: 198588
@@ -163,4 +163,4 @@ total:
 ---
 
 ---
-{"id":460746411,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOO3qbac4bdm6r","tag_name":"v2.104.2","target_commitish":"main","name":"Release v2.104.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-27T15:02:03Z","updated_at":"2026-11-27T15:04:39Z","published_at":"2026-11-27T15:02:05Z","assets":[{"id":800928463,"node_id":"RA_kwDOO3qbac4vvTLP","name":"n8n-mcp-2.104.2.intoto.jsonl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":25515,"digest":"sha256:b457648e969dfc7aeae03b76d826a1a929d022eabe0ce5c2194fb4989278142a","download_count":7,"created_at":"2026-11-27T15:04:39Z","updated_at":"2026-11-27T15:04:39Z"},{"id":800926246,"node_id":"RA_kwDOO3qbac4vvSom","name":"n8n-mcp-2.104.2.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2081,"digest":"sha256:2777d8e4e92d6a366461032fb2f286d0ca1532215dda3884bc19fb440045ce45","download_count":9,"created_at":"2026-11-27T15:03:55Z","updated_at":"2026-11-27T15:03:55Z"}],"body":"# Release v2.104.2\n\nGenerating release notes from v2.104.1 to HEAD\n### 🐛 Bug Fixes\n\n- Let the MCP SDK negotiate the protocol revision (2.104.2) (#1253) (c8e7e46)\n\n---\n\n**Release Statistics:**\n- 1 commit\n- 1 contributor\n- Contributors: Romuald Członkowski\n\n---\n\n## Installation\n\n### NPM Package\n```bash\n# Install globally\nnpm install -g n8n-mcp\n\n# Or run directly\nnpx n8n-mcp\n```\n\n### Docker\n```bash\n# Standard image\ndocker run -p 3000:3000 ghcr.io/czlonkowski/n8n-mcp:v2.104.2\n\n# Railway optimized\ndocker run -p 3000:3000 ghcr.io/czlonkowski/n8n-mcp-railway:v2.104.2\n```\n\n## Documentation\n- [Installation Guide](https://github.com/czlonkowski/n8n-mcp#installation)\n- [Docker Deployment](https://github.com/czlonkowski/n8n-mcp/blob/main/docs/DOCKER_README.md)\n- [n8n Integration](https://github.com/czlonkowski/n8n-mcp/blob/main/docs/N8N_DEPLOYMENT.md)\n- [Complete Changelog](https://github.com/czlonkowski/n8n-mcp/blob/main/docs/CHANGELOG.md)\n\n🤖 *Generated with [Claude Code](https://claude.ai/code)*\n"}
+{"id":460746411,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOO3qbac4bdm6r","tag_name":"v2.104.2","target_commitish":"main","name":"Release v2.104.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-27T15:02:03Z","updated_at":"2026-11-27T15:04:39Z","published_at":"2026-11-27T15:02:05Z","assets":[{"id":800928463,"node_id":"RA_kwDOO3qbac4vvTLP","name":"n8n-mcp-2.104.2.intoto.jsonl","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":25515,"digest":"sha256:b457648e969dfc7aeae03b76d826a1a929d022eabe0ce5c2194fb4989278142a","download_count":8,"created_at":"2026-11-27T15:04:39Z","updated_at":"2026-11-27T15:04:39Z"},{"id":800926246,"node_id":"RA_kwDOO3qbac4vvSom","name":"n8n-mcp-2.104.2.mcpb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":2081,"digest":"sha256:2777d8e4e92d6a366461032fb2f286d0ca1532215dda3884bc19fb440045ce45","download_count":10,"created_at":"2026-11-27T15:03:55Z","updated_at":"2026-11-27T15:03:55Z"}],"body":"# Release v2.104.2\n\nGenerating release notes from v2.104.1 to HEAD\n### 🐛 Bug Fixes\n\n- Let the MCP SDK negotiate the protocol revision (2.104.2) (#1253) (c8e7e46)\n\n---\n\n**Release Statistics:**\n- 1 commit\n- 1 contributor\n- Contributors: Romuald Członkowski\n\n---\n\n## Installation\n\n### NPM Package\n```bash\n# Install globally\nnpm install -g n8n-mcp\n\n# Or run directly\nnpx n8n-mcp\n```\n\n### Docker\n```bash\n# Standard image\ndocker run -p 3000:3000 ghcr.io/czlonkowski/n8n-mcp:v2.104.2\n\n# Railway optimized\ndocker run -p 3000:3000 ghcr.io/czlonkowski/n8n-mcp-railway:v2.104.2\n```\n\n## Documentation\n- [Installation Guide](https://github.com/czlonkowski/n8n-mcp#installation)\n- [Docker Deployment](https://github.com/czlonkowski/n8n-mcp/blob/main/docs/DOCKER_README.md)\n- [n8n Integration](https://github.com/czlonkowski/n8n-mcp/blob/main/docs/N8N_DEPLOYMENT.md)\n- [Complete Changelog](https://github.com/czlonkowski/n8n-mcp/blob/main/docs/CHANGELOG.md)\n\n🤖 *Generated with [Claude Code](https://claude.ai/code)*\n"}
