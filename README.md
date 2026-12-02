@@ -38,22 +38,22 @@ Total: **264,039** lines of code across **758** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 23,332 · **Forks**: 3,677 · **Open issues**: 451 · **Contributors**: 37
+- **Stars**: 23,336 · **Forks**: 3,677 · **Open issues**: 435 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 322 · **Merged PRs**: 440 · **Open PRs**: 40 · **Closed issues**: 432 · **Open issues**: 19 · **Commits**: 1384
+- **Releases**: 322 · **Merged PRs**: 440 · **Open PRs**: 40 · **Closed issues**: 415 · **Open issues**: 20 · **Commits**: 1384
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 13 | 16 | 11 | 1 | 1 | 25 |
-| last60d | 2026-10-02 | 30 | 29 | 18 | 7 | 1 | 70 |
-| 90d | 2026-09-02 | 51 | 53 | 23 | 32 | 2 | 135 |
-| last180d | 2026-06-04 | 100 | 150 | 34 | 70 | 10 | 280 |
-| 360d | 2025-12-06 | 100 | 275 | 39 | 218 | 14 | 433 |
-| last720d | 2024-12-11 | 100 | 440 | 40 | 432 | 19 | 1384 |
+| 30d | 2026-11-02 | 13 | 15 | 11 | 1 | 2 | 25 |
+| last60d | 2026-10-03 | 30 | 29 | 18 | 7 | 2 | 70 |
+| 90d | 2026-09-03 | 49 | 49 | 23 | 30 | 3 | 135 |
+| last180d | 2026-06-05 | 100 | 150 | 34 | 70 | 10 | 280 |
+| 360d | 2025-12-07 | 100 | 274 | 39 | 200 | 15 | 433 |
+| last720d | 2024-12-12 | 100 | 440 | 40 | 415 | 20 | 1384 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for n8n-mcp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:35Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:18:11Z._
