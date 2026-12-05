@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 13 | 15 | 11 | 1 | 2 | 27 |
-| last60d | 2026-10-05 | 32 | 31 | 18 | 7 | 2 | 72 |
-| 90d | 2026-09-05 | 44 | 50 | 23 | 29 | 3 | 137 |
-| last180d | 2026-06-07 | 100 | 151 | 34 | 68 | 10 | 282 |
-| 360d | 2025-12-09 | 100 | 274 | 39 | 198 | 15 | 435 |
-| last720d | 2024-12-14 | 100 | 442 | 40 | 415 | 20 | 1386 |
+| 30d | 2026-11-05 | 13 | 14 | 11 | 1 | 2 | 27 |
+| last60d | 2026-10-06 | 32 | 29 | 18 | 6 | 2 | 72 |
+| 90d | 2026-09-06 | 44 | 50 | 23 | 29 | 3 | 137 |
+| last180d | 2026-06-08 | 100 | 151 | 34 | 68 | 10 | 282 |
+| 360d | 2025-12-10 | 100 | 274 | 39 | 197 | 15 | 435 |
+| last720d | 2024-12-15 | 100 | 442 | 40 | 415 | 20 | 1386 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for n8n-mcp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:31:55Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:10:10Z._
