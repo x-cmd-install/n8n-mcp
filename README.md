@@ -31,8 +31,8 @@ Overall score: **7.8 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 1/14 approved changesets -- score normalized to 0
-- **Vulnerabilities** (0/10) — 113 existing vulnerabilities detected
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Vulnerabilities** (0/10) — 119 existing vulnerabilities detected
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 23,353 · **Forks**: 3,679 · **Open issues**: 435 · **Contributors**: 37
+- **Stars**: 23,357 · **Forks**: 3,678 · **Open issues**: 435 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 324 · **Merged PRs**: 442 · **Open PRs**: 41 · **Closed issues**: 415 · **Open issues**: 20 · **Commits**: 1386
+- **Releases**: 324 · **Merged PRs**: 442 · **Open PRs**: 42 · **Closed issues**: 415 · **Open issues**: 20 · **Commits**: 1386
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 13 | 14 | 12 | 1 | 2 | 0 |
-| last60d | 2026-10-07 | 30 | 29 | 19 | 6 | 2 | 0 |
-| 90d | 2026-09-07 | 44 | 50 | 22 | 29 | 3 | 0 |
-| last180d | 2026-06-09 | 100 | 150 | 35 | 68 | 10 | 0 |
-| 360d | 2025-12-11 | 100 | 274 | 40 | 197 | 15 | 0 |
-| last720d | 2024-12-16 | 100 | 442 | 41 | 415 | 20 | 1386 |
+| 30d | 2026-11-08 | 9 | 11 | 13 | 1 | 2 | 8 |
+| last60d | 2026-10-09 | 30 | 29 | 20 | 6 | 2 | 72 |
+| 90d | 2026-09-09 | 44 | 48 | 23 | 28 | 3 | 125 |
+| last180d | 2026-06-11 | 100 | 149 | 36 | 68 | 10 | 271 |
+| 360d | 2025-12-13 | 100 | 273 | 41 | 197 | 15 | 428 |
+| last720d | 2024-12-18 | 100 | 442 | 42 | 415 | 20 | 1386 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for n8n-mcp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:32:11Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:22:20Z._

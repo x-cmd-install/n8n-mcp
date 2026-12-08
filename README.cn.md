@@ -31,8 +31,8 @@ x install n8n-mcp
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 1/14 approved changesets -- score normalized to 0
-- **Vulnerabilities** (0/10) — 113 existing vulnerabilities detected
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Vulnerabilities** (0/10) — 119 existing vulnerabilities detected
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install n8n-mcp
 
 ## 流行度
 
-- **Star**: 23,353 · **Fork**: 3,679 · **开放 issue**: 435 · **贡献者**: 37
+- **Star**: 23,357 · **Fork**: 3,678 · **开放 issue**: 435 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 324 · **已合并 PR**: 442 · **开放 PR**: 41 · **已关闭 issue**: 415 · **开放 issue**: 20 · **提交数**: 1386
+- **发布数**: 324 · **已合并 PR**: 442 · **开放 PR**: 42 · **已关闭 issue**: 415 · **开放 issue**: 20 · **提交数**: 1386
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 13 | 14 | 12 | 1 | 2 | 0 |
-| last60d | 2026-10-07 | 30 | 29 | 19 | 6 | 2 | 0 |
-| 90d | 2026-09-07 | 44 | 50 | 22 | 29 | 3 | 0 |
-| last180d | 2026-06-09 | 100 | 150 | 35 | 68 | 10 | 0 |
-| 360d | 2025-12-11 | 100 | 274 | 40 | 197 | 15 | 0 |
-| last720d | 2024-12-16 | 100 | 442 | 41 | 415 | 20 | 1386 |
+| 30d | 2026-11-08 | 9 | 11 | 13 | 1 | 2 | 8 |
+| last60d | 2026-10-09 | 30 | 29 | 20 | 6 | 2 | 72 |
+| 90d | 2026-09-09 | 44 | 48 | 23 | 28 | 3 | 125 |
+| last180d | 2026-06-11 | 100 | 149 | 36 | 68 | 10 | 271 |
+| 360d | 2025-12-13 | 100 | 273 | 41 | 197 | 15 | 428 |
+| last720d | 2024-12-18 | 100 | 442 | 42 | 415 | 20 | 1386 |
 
 ## Release 资产
 
@@ -81,4 +81,4 @@ n8n-mcp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:32:12Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:22:21Z._
