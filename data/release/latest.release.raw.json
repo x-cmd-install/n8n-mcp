@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 28491,
       "digest": "sha256:1bf52fb40de3a450483ec08d1d84767d555a8159a1c6f42be1275d18fe395b6b",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-03T15:19:40Z",
       "updated_at": "2026-12-03T15:19:41Z",
       "browser_download_url": "https://github.com/czlonkowski/n8n-mcp/releases/download/v2.106.0/n8n-mcp-2.106.0.intoto.jsonl"
