@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2080,
       "digest": "sha256:b5bcf5b024b6e14c5e6002e86c9a1e852eaf06cffdd3cb6281bb17aead08b348",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-11T19:47:01Z",
       "updated_at": "2026-12-11T19:47:02Z",
       "browser_download_url": "https://github.com/czlonkowski/n8n-mcp/releases/download/v2.107.0/n8n-mcp-2.107.0.mcpb"
