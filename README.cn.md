@@ -26,13 +26,13 @@ x install n8n-mcp
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.8 / 10**
+总评分: **7.7 / 10**
 
 评分最低的几项:
 
 - **Code-Review** (0/10) — Found 1/15 approved changesets -- score normalized to 0
-- **Vulnerabilities** (0/10) — 125 existing vulnerabilities detected
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Vulnerabilities** (0/10) — 125 existing vulnerabilities detected
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install n8n-mcp
 
 ## 流行度
 
-- **Star**: 23,386 · **Fork**: 3,682 · **开放 issue**: 433 · **贡献者**: 37
+- **Star**: 23,404 · **Fork**: 3,680 · **开放 issue**: 433 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 325 · **已合并 PR**: 443 · **开放 PR**: 44 · **已关闭 issue**: 413 · **开放 issue**: 20 · **提交数**: 1387
+- **发布数**: 325 · **已合并 PR**: 443 · **开放 PR**: 43 · **已关闭 issue**: 413 · **开放 issue**: 20 · **提交数**: 1387
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 9 | 9 | 14 | 1 | 2 | 6 |
-| last60d | 2026-10-15 | 30 | 28 | 22 | 4 | 2 | 68 |
-| 90d | 2026-09-15 | 39 | 43 | 25 | 16 | 3 | 83 |
-| last180d | 2026-06-17 | 100 | 148 | 38 | 64 | 10 | 249 |
-| 360d | 2025-12-19 | 100 | 272 | 43 | 185 | 15 | 424 |
-| last720d | 2024-12-24 | 100 | 443 | 44 | 413 | 20 | 1387 |
+| 30d | 2026-11-15 | 9 | 9 | 13 | 1 | 2 | 6 |
+| last60d | 2026-10-16 | 29 | 28 | 21 | 4 | 2 | 68 |
+| 90d | 2026-09-16 | 39 | 36 | 24 | 8 | 3 | 83 |
+| last180d | 2026-06-18 | 100 | 146 | 37 | 64 | 10 | 249 |
+| 360d | 2025-12-20 | 100 | 272 | 42 | 185 | 15 | 424 |
+| last720d | 2024-12-25 | 100 | 443 | 43 | 413 | 20 | 1387 |
 
 ## Release 资产
 
@@ -80,4 +80,4 @@ n8n-mcp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T15:34:26Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:38:18Z._
