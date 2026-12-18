@@ -14,12 +14,12 @@ x install n8n-mcp
 
 ## Code insight
 
-Total: **262,578** lines of code across **762** files in the top 5 languages.
+Total: **262,579** lines of code across **762** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 198,731 | 25,281 | 33,331 | 650 |
-| Json | 55,335 | 0 | 3 | 27 |
+| Json | 55,336 | 0 | 3 | 27 |
 | JavaScript | 5,136 | 642 | 917 | 42 |
 | Sh | 1,645 | 322 | 337 | 22 |
 | Tsx | 725 | 3 | 30 | 21 |
@@ -30,9 +30,9 @@ Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 1/15 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 1/16 approved changesets -- score normalized to 0
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-- **Vulnerabilities** (0/10) — 125 existing vulnerabilities detected
+- **Vulnerabilities** (0/10) — 126 existing vulnerabilities detected
 
 ## Source
 
@@ -42,34 +42,35 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.107.0` (2026-12-11)
-- **Last commit**: 2026-12-11
-- **Assets in release**: 1
+- **Latest**: `v2.108.0` (2026-12-17)
+- **Last commit**: 2026-12-17
+- **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 23,411 · **Forks**: 3,679 · **Open issues**: 433 · **Contributors**: 37
+- **Stars**: 23,421 · **Forks**: 3,683 · **Open issues**: 433 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 325 · **Merged PRs**: 443 · **Open PRs**: 43 · **Closed issues**: 413 · **Open issues**: 20 · **Commits**: 1387
+- **Releases**: 326 · **Merged PRs**: 444 · **Open PRs**: 44 · **Closed issues**: 413 · **Open issues**: 20 · **Commits**: 1388
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 9 | 9 | 12 | 1 | 1 | 6 |
-| last60d | 2026-10-17 | 29 | 28 | 21 | 4 | 2 | 68 |
-| 90d | 2026-09-17 | 37 | 36 | 24 | 8 | 3 | 83 |
-| last180d | 2026-06-19 | 100 | 143 | 37 | 64 | 10 | 249 |
-| 360d | 2025-12-21 | 100 | 271 | 42 | 185 | 15 | 424 |
-| last720d | 2024-12-26 | 100 | 443 | 43 | 413 | 20 | 1387 |
+| 30d | 2026-11-18 | 9 | 7 | 13 | 1 | 1 | 7 |
+| last60d | 2026-10-19 | 28 | 28 | 16 | 4 | 2 | 69 |
+| 90d | 2026-09-19 | 38 | 37 | 25 | 8 | 3 | 84 |
+| last180d | 2026-06-21 | 99 | 139 | 38 | 63 | 10 | 250 |
+| 360d | 2025-12-23 | 100 | 270 | 43 | 184 | 15 | 425 |
+| last720d | 2024-12-28 | 100 | 444 | 44 | 413 | 20 | 1388 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [n8n-mcp-2.107.0.mcpb](https://github.com/czlonkowski/n8n-mcp/releases/download/v2.107.0/n8n-mcp-2.107.0.mcpb) | 2.0 KiB | `other` |
+| [n8n-mcp-2.108.0.intoto.jsonl](https://github.com/czlonkowski/n8n-mcp/releases/download/v2.108.0/n8n-mcp-2.108.0.intoto.jsonl) | 23.0 KiB | `other` |
+| [n8n-mcp-2.108.0.mcpb](https://github.com/czlonkowski/n8n-mcp/releases/download/v2.108.0/n8n-mcp-2.108.0.mcpb) | 2.0 KiB | `other` |
 
 ## Improve this data
 
@@ -80,4 +81,4 @@ Install metadata for n8n-mcp lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:03:47Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:19:32Z._
