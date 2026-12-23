@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 23560,
       "digest": "sha256:90981e4b8f606804b4c5111c16c92b35de321757ff65855ab028b65e9433b8ef",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-17T12:57:40Z",
       "updated_at": "2026-12-17T12:57:41Z",
       "browser_download_url": "https://github.com/czlonkowski/n8n-mcp/releases/download/v2.108.0/n8n-mcp-2.108.0.intoto.jsonl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2079,
       "digest": "sha256:341ce8ee795ef392c6b672c9cdd4672956e4955cd74dfbb244493c038b7524ec",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-17T12:56:41Z",
       "updated_at": "2026-12-17T12:56:42Z",
       "browser_download_url": "https://github.com/czlonkowski/n8n-mcp/releases/download/v2.108.0/n8n-mcp-2.108.0.mcpb"
