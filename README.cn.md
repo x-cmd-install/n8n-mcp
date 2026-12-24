@@ -14,25 +14,15 @@ x install n8n-mcp
 
 ## 代码洞察
 
-合计: **262,579** 行代码（覆盖前 5 种语言、共 **762** 个文件）。
+合计: **262,824** 行代码（覆盖前 5 种语言、共 **765** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 198,731 | 25,281 | 33,331 | 650 |
+| TypeScript | 198,974 | 25,304 | 33,347 | 653 |
 | Json | 55,336 | 0 | 3 | 27 |
 | JavaScript | 5,136 | 642 | 917 | 42 |
 | Sh | 1,645 | 322 | 337 | 22 |
 | Tsx | 725 | 3 | 30 | 21 |
-
-## OpenSSF Scorecard 评分
-
-总评分: **7.7 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 1/16 approved changesets -- score normalized to 0
-- **Vulnerabilities** (0/10) — 127 existing vulnerabilities detected
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
 
@@ -42,35 +32,35 @@ x install n8n-mcp
 
 ## 发布
 
-- **最新版本**: `v2.108.0` (2026-12-17)
-- **最近提交**: 2026-12-17
+- **最新版本**: `v2.109.0` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 23,443 · **Fork**: 3,687 · **开放 issue**: 434 · **贡献者**: 37
+- **Star**: 23,452 · **Fork**: 3,690 · **开放 issue**: 434 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 326 · **已合并 PR**: 444 · **开放 PR**: 44 · **已关闭 issue**: 413 · **开放 issue**: 21 · **提交数**: 1388
+- **发布数**: 327 · **已合并 PR**: 444 · **开放 PR**: 43 · **已关闭 issue**: 413 · **开放 issue**: 21 · **提交数**: 1389
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 7 | 7 | 13 | 0 | 2 | 6 |
-| last60d | 2026-10-24 | 23 | 20 | 15 | 3 | 3 | 36 |
-| 90d | 2026-09-24 | 36 | 35 | 24 | 8 | 4 | 78 |
-| last180d | 2026-06-26 | 96 | 124 | 38 | 62 | 11 | 214 |
-| 360d | 2025-12-28 | 100 | 268 | 43 | 183 | 15 | 424 |
-| last720d | 2025-01-02 | 100 | 444 | 44 | 413 | 21 | 1388 |
+| 30d | 2026-11-24 | 8 | 7 | 13 | 0 | 2 | 7 |
+| last60d | 2026-10-25 | 20 | 20 | 15 | 3 | 3 | 37 |
+| 90d | 2026-09-25 | 37 | 35 | 23 | 8 | 4 | 79 |
+| last180d | 2026-06-27 | 96 | 124 | 38 | 62 | 11 | 215 |
+| 360d | 2025-12-29 | 100 | 267 | 42 | 182 | 15 | 425 |
+| last720d | 2025-01-03 | 100 | 444 | 43 | 413 | 21 | 1389 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [n8n-mcp-2.108.0.intoto.jsonl](https://github.com/czlonkowski/n8n-mcp/releases/download/v2.108.0/n8n-mcp-2.108.0.intoto.jsonl) | 23.0 KiB | `other` |
-| [n8n-mcp-2.108.0.mcpb](https://github.com/czlonkowski/n8n-mcp/releases/download/v2.108.0/n8n-mcp-2.108.0.mcpb) | 2.0 KiB | `other` |
+| [n8n-mcp-2.109.0.intoto.jsonl](https://github.com/czlonkowski/n8n-mcp/releases/download/v2.109.0/n8n-mcp-2.109.0.intoto.jsonl) | 21.8 KiB | `other` |
+| [n8n-mcp-2.109.0.mcpb](https://github.com/czlonkowski/n8n-mcp/releases/download/v2.109.0/n8n-mcp-2.109.0.mcpb) | 2.0 KiB | `other` |
 
 ## 改进这些数据
 
@@ -81,4 +71,4 @@ n8n-mcp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:43:03Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:45:43Z._
