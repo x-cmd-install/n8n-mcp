@@ -24,16 +24,6 @@ x install n8n-mcp
 | Sh | 1,645 | 322 | 337 | 22 |
 | Tsx | 725 | 3 | 30 | 21 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **7.7 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 1/17 approved changesets -- score normalized to 0
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-- **Vulnerabilities** (0/10) — 136 existing vulnerabilities detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/czlonkowski/n8n-mcp>
@@ -48,22 +38,22 @@ x install n8n-mcp
 
 ## 流行度
 
-- **Star**: 23,466 · **Fork**: 3,697 · **开放 issue**: 436 · **贡献者**: 37
+- **Star**: 23,473 · **Fork**: 3,703 · **开放 issue**: 436 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 327 · **已合并 PR**: 444 · **开放 PR**: 47 · **已关闭 issue**: 413 · **开放 issue**: 23 · **提交数**: 1389
+- **发布数**: 327 · **已合并 PR**: 444 · **开放 PR**: 48 · **已关闭 issue**: 413 · **开放 issue**: 23 · **提交数**: 1389
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 5 | 4 | 16 | 0 | 4 | 3 |
-| last60d | 2026-10-29 | 18 | 20 | 19 | 1 | 5 | 31 |
-| 90d | 2026-09-29 | 36 | 34 | 26 | 7 | 5 | 78 |
-| last180d | 2026-07-01 | 96 | 120 | 39 | 62 | 13 | 202 |
-| 360d | 2026-01-02 | 100 | 266 | 46 | 180 | 17 | 419 |
-| last720d | 2025-01-07 | 100 | 444 | 47 | 413 | 23 | 1389 |
+| 30d | 2026-11-29 | 5 | 4 | 17 | 0 | 4 | 0 |
+| last60d | 2026-10-30 | 18 | 20 | 20 | 1 | 5 | 0 |
+| 90d | 2026-09-30 | 36 | 34 | 27 | 7 | 5 | 0 |
+| last180d | 2026-07-02 | 96 | 118 | 40 | 62 | 10 | 0 |
+| 360d | 2026-01-03 | 100 | 265 | 47 | 180 | 17 | 0 |
+| last720d | 2025-01-08 | 100 | 444 | 48 | 413 | 23 | 1389 |
 
 ## Release 资产
 
@@ -81,4 +71,4 @@ n8n-mcp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:31:21Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T08:07:03Z._
